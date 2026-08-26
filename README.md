@@ -78,6 +78,9 @@ Dictionary Sensitivity: Weak passwords (e.g., password1) are resolved almost ins
 Mitigation: Use strong passphrases (16+ characters combining uppercase, lowercase, numbers, and special symbols) to render dictionary and brute-force computational attacks mathematically unfeasible.
 
 
+
+
+
 👤 Author Unzila Cybersecurity Professional B082 LinkedIn: https://www.linkedin.com/in/unzila-tanveer-71144139b
 
 📌 Project Information Program Name: Cybersecurity program at Networkwalks | Week: 02 | Repository: GitHub
