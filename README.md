@@ -41,6 +41,8 @@ Retrieve the cracked credential from the application table once complete.
 
 
 
+
+
 🌐 Method 2: Online Cracking (Networkwalks Tools)
 Overview
 
